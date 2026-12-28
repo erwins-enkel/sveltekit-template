@@ -36,11 +36,11 @@
 		"drizzle-kit",
 		"mode-watcher"
 	],
-	"duplicates": {
+	"duplication": {
 		"ignore": ["**/.svelte-kit/**", "**/drizzle/**", "**/src/lib/components/ui/**", "**/scripts/**"]
 	},
 	"rules": {
-		"duplicate-exports": "off"
+		"duplicate-export": "off"
 	},
 	"health": {
 		"maxCyclomatic": 20,
