@@ -285,7 +285,7 @@ locally:
 ```bash
 bunx fallow            # full report
 bunx fallow fix        # auto-fix the safe stuff
-bunx fallow audit      # same gate as CI
+bunx fallow audit --base origin/main --fail-on-findings # same gate as CI
 ```
 
 Config: [`.fallowrc.json`](./.fallowrc.json). Tune `entry`,
