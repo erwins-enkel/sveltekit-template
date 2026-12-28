@@ -59,4 +59,4 @@ jobs:
       - name: Fallow audit (PR delta)
         # Skip on direct pushes to main — there's no base to diff against.
         if: github.event_name == 'pull_request'
-        run: bunx fallow@4.1.0 audit --base origin/${{ github.base_ref }} --fail-on-findings
+        run: bunx fallow audit --base origin/${{ github.base_ref }} --fail-on-findings
