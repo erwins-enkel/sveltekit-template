@@ -71,7 +71,7 @@
 		"dotenv": "^18.0.10",
 		"drizzle-orm": "^0.45.4",
 		"tailwind-merge": "^3.7.3",
-		"tailwind-variants": "^4.1.0",
+		"tailwind-variants": "^4.2.0",
 		"valibot": "^1.5.0"
 	}
 }
