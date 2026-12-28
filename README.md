@@ -277,7 +277,7 @@ catch failures locally first:
 - `.husky/pre-push` — the full CI-equivalent gate (lint, check, test, build)
   so a red push never reaches a PR.
 
-**Fallow** runs on every PR (`fallow audit --fail-on-issues`) and fails the
+**Fallow** runs on every PR (`fallow audit --fail-on-findings`) and fails the
 check if the PR introduces new dead code, complexity violations, or unlisted
 dependencies. Inherited issues don't block — only the delta matters. Run
 locally:
